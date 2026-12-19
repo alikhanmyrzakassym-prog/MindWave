@@ -39,8 +39,11 @@ python code/v10_analysis.py data/physionet data/graz data/lee results/classic_me
 python code/v10_analysis.py data/physionet data/graz data/lee results/lee_metrics.csv lee
 
 # 3. Tables, hypothesis tests and figures
-python code/v10_summarize.py results results/classic_metrics.csv results/lee_metrics.csv   # or the .csv.gz files in results/
+python code/v10_summarize.py results results/classic_metrics.csv results/lee_metrics.csv
 python code/v10_figures.py results results/figures
+
+# To rebuild the tables from the shipped per-assignment files, without step 2:
+python code/v10_summarize.py results results/assignment_metrics_physionet_graz.csv.gz results/assignment_metrics_lee2019.csv.gz
 ```
 
 Seeds are fixed: stratified folds use scikit-learn `random_state` 0–4, mixed two-fold splits NumPy

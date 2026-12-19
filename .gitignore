@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/raw/
+data/*.mat
+data/*.edf
+*.npz
+.DS_Store

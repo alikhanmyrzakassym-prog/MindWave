@@ -1,0 +1,8 @@
+# Python 3.13
+mne==1.13.2
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+pandas==2.2.3
+matplotlib==3.10.8
+pyriemann==0.12

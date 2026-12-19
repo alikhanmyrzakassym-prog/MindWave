@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "MindWave: cross-fitted calibration of abstention cutoffs for refitted motor-imagery EEG decoders"
+version: "10.0.0"
+authors:
+  - family-names: Myrzakassym
+    given-names: Alikhan
+repository-code: "https://github.com/alikhanmyrzakassym-prog/mindwave"
+license: MIT
+keywords:
+  - brain-computer interface
+  - motor imagery
+  - EEG
+  - selective classification
+  - cross-fitting

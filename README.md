@@ -18,7 +18,7 @@ decoders (CSP-LDA, CSP-SVM, tangent-space logistic regression).
 | `code/v10_summarize.py` | Participant averaging, bootstrap intervals, contrasts and the pre-specified hypothesis tests |
 | `code/v10_figures.py` | Figures 1–5 of the paper |
 | `results/` | Summary tables (CSV), figures and per-assignment metrics (`assignment_metrics_*.csv.gz`) |
-| `code/docs_build/` | Scripts that write the paper, supplement and conference version from the result tables (paths at the top of each script) |
+| `code/docs_build/` | Scripts that write the paper, supplement and conference version from the result tables (outputs under `build/`) |
 | `data/lee2019_download_manifest.csv` | SHA-256 digest and trial counts of every Lee2019 file |
 | `docs/` | Paper, supplement, conference version and the REFORMS checklist |
 
@@ -44,6 +44,14 @@ python code/v10_figures.py results results/figures
 
 # To rebuild the tables from the shipped per-assignment files, without step 2:
 python code/v10_summarize.py results results/assignment_metrics_physionet_graz.csv.gz results/assignment_metrics_lee2019.csv.gz
+```
+
+To regenerate document drafts (requires `python-docx` and, for the conference PDF, `pdflatex`):
+
+```bash
+pip install python-docx
+python code/docs_build/v10_build_docs.py
+python code/docs_build/v10_embc.py
 ```
 
 Seeds are fixed: stratified folds use scikit-learn `random_state` 0–4, mixed two-fold splits NumPy

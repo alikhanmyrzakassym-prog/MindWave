@@ -1,11 +1,14 @@
 """EMBC-style 4-page version of MindWave V10 (IEEEtran conference). Numbers are read from the summary CSVs."""
-import sys, shutil, subprocess
+import shutil, subprocess
 from pathlib import Path
-sys.path.insert(0, '/home/claude/scripts')
 from v10_numbers import load, f1, f2, sign
 from v10_text_results import numbers
 
-S = Path('/home/claude/v10out/summary'); FIG = Path('/home/claude/v10out/figures'); OUT = Path('/home/claude/embc_tex')
+ROOT = Path(__file__).resolve().parents[2]
+S = ROOT / 'results'
+FIG = S / 'figures'
+OUT = ROOT / 'build' / 'embc'
+OUT.mkdir(parents=True, exist_ok=True)
 D = load(S); N = numbers(D); s, c, ref = D['s'], D['c'], D['ref']
 PN, GZ, LE, GX, LX = 'PhysioNet|within', 'Graz|within', 'Lee2019|within', 'Graz|cross', 'Lee2019|cross'
 MODEL = {'LDA': 'CSP-LDA', 'SVM': 'CSP-SVM', 'TSLR': 'TS-LR'}

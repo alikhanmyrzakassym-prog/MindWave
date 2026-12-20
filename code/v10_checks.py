@@ -1,6 +1,9 @@
 import sys, warnings
-sys.argv = ['x', '/home/claude/rawdata/physionet', '/home/claude/rawdata/graz', '/home/claude/data_lee', '/tmp/x.csv', 'lee']
-sys.path.insert(0, '/home/claude/scripts')
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.argv = [sys.argv[0], str(ROOT / 'data' / 'physionet'), str(ROOT / 'data' / 'graz'),
+            str(ROOT / 'data' / 'lee'), str(ROOT / 'results' / 'check_metrics.csv'), 'lee']
 import numpy as np
 import v10_analysis as v
 from pyriemann.estimation import Covariances

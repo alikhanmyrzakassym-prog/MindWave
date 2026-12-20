@@ -5,3 +5,4 @@ data/*.mat
 data/*.edf
 *.npz
 .DS_Store
+build/

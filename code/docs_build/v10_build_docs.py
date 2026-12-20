@@ -1,7 +1,5 @@
 """Build the V10 paper and supplement (.docx) from the text modules and the summary CSVs."""
-import sys
 from pathlib import Path
-sys.path.insert(0, '/home/claude/scripts')
 from v10_build import build
 from v10_numbers import load
 from v10_text_intro_methods import intro_methods
@@ -10,9 +8,12 @@ from v10_text_end import limitations, availability
 from v10_refs import ref_blocks
 from v10_supplement import supplement
 
-S = Path('/home/claude/v10out/summary'); FIG = Path('/home/claude/v10out/figures'); OUT = Path('/home/claude/v10build')
-OUT.mkdir(exist_ok=True)
-TEMPLATE = '/home/claude/v8/MindWave_V8_Note.docx'
+ROOT = Path(__file__).resolve().parents[2]
+S = ROOT / 'results'
+FIG = S / 'figures'
+OUT = ROOT / 'build' / 'docs'
+OUT.mkdir(parents=True, exist_ok=True)
+TEMPLATE = ROOT / 'docs' / 'MindWave_V10_Paper.docx'
 TITLE = 'Cross-fitted calibration of abstention cutoffs for refitted motor-imagery decoders: a pre-specified replication across three EEG datasets'
 
 D = load(S)

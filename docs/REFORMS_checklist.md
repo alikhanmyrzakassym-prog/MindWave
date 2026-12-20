@@ -14,7 +14,7 @@ machine-learning-based science. Section numbers below refer to the V10 paper (P)
 ## 2. Computational reproducibility
 - **2a Data.** PhysioNet doi:10.13026/C28G6P; BCI Competition IV 2a (Graz data set A); Lee2019 GigaDB 100542.
   SHA-256 digests in the repository manifests. P 2.1.
-- **2b Code.** https://github.com/alikhanmyrzakassym-prog/mindwave (branch/release v10), `code/`.
+- **2b Code.** https://github.com/alikhanmyrzakassym-prog/mindwave, `code/`.
 - **2c Computing infrastructure.** Linux, 2 CPU cores, Python 3.13; package versions in `requirements.txt`.
 - **2d README.** `README.md` describes data download and the commands that produce every table and figure.
 - **2e Reproduction script.** `code/lee2019_prepare.py`, `code/v10_analysis.py`, `code/v10_summarize.py`,

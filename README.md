@@ -71,12 +71,6 @@ H5 H1 holds from day 1 to day 2 (not supported). Full tables: `results/summary.c
 repository (branch `v10`) at 18:00 UTC on 19 December 2026, before the Lee2019 analysis was run. It was not
 registered with a third party, so the paper calls it pre-specified rather than preregistered.
 
-## AI assistance
-
-Earlier versions used ChatGPT (OpenAI) and Anara for ideation, literature discovery, coding, computation,
-figures and drafting. Claude (Anthropic) wrote and ran the V10 code, drew the figures and drafted the V10
-documents. All empirical results come from public EEG recordings.
-
 ## License
 
 Code: MIT (see `LICENSE`). The EEG datasets keep their own licences and are not redistributed here.

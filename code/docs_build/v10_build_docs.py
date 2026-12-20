@@ -30,7 +30,10 @@ N.update({
 for u in cnt.index:
     N['n_' + u] = str(int(cnt.loc[u, 'participants']))
 
-note = [('title', TITLE), ('subtitle', 'Alikhan Myrzakassym'), ('h1', 'Abstract')]
+note = [('title', TITLE), ('subtitle', 'Alikhan Myrzakassym'),
+        ('p', 'School-Gymnasium No. 38 named after N. Ondasynov, Shymkent, Kazakhstan'),
+        ('p', 'E-mail: alikhanmyrzakassym@gmail.com. ORCID: 0009-0003-1846-8066'),
+        ('h1', 'Abstract')]
 note += abstract(D, N)
 note += intro_methods(N, FIG)
 note += results(D, N, FIG)
